@@ -86,8 +86,9 @@ lane/
 ├── go.mod
 ├── go.sum
 ├── Makefile                  # build, test, lint, install targets
+├── .editorconfig             # Editor settings (indent, charset, line endings)
+├── .golangci.yml             # Linter config (golangci-lint v2 format)
 ├── .goreleaser.yml           # Release automation
-├── .golangci.yml             # Linter config
 └── CLAUDE.md                 # This file
 ```
 
